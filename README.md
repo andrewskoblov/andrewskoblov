@@ -37,12 +37,6 @@ An AI-assisted fraud detection system designed to help analysts identify suspici
 
 [View Project](https://github.com/andrewskoblov/ai-capstone-financial-fraud-detection-system)
 
-### Applied AI Music System
-
-An AI-powered music recommendation system incorporating retrieval-augmented generation, guardrails, and automated evaluation.
-
-[View Project](https://github.com/andrewskoblov/applied-ai-music-system)
-
 ## Technical Skills
 
 ![Technical Skills](https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,aws)
